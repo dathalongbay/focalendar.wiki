@@ -16,3 +16,4 @@ Welcome to the focalendar wiki!
 ### 27 - 9 : typescript
 ### 28 , 29 : nghỉ cuối tuần 
 ### 30 - 9  : typescript
+### 1.10 đến 8.10 : elastic search 
